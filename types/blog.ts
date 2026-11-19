@@ -4,7 +4,8 @@ export interface Publication {
     title: string;
     authors: string;
     venue: string; // Preprint or conference name
-    pdfUrl?: string;
+    pdfUrl?: string; // paper page: publisher, arXiv, or a hosted PDF
+    doi?: string; // bare DOI, e.g. 10.1145/3849726.3856090
     codeUrl?: string;
     projectUrl?: string;
     coFirstAuthors?: string;

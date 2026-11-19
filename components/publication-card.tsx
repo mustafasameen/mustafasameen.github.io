@@ -42,8 +42,10 @@ function venueWithYear(venue: string, year?: string) {
 }
 
 function paperLinks(meta: Publication["metadata"]) {
+  const doi = meta.doi?.trim();
   return [
     { label: "Paper", href: meta.pdfUrl?.trim() },
+    { label: "DOI", href: doi ? `https://doi.org/${doi}` : undefined },
     { label: "Code", href: meta.codeUrl?.trim() },
     { label: "Website", href: meta.projectUrl?.trim() },
   ].filter((link): link is { label: string; href: string } => Boolean(link.href));
