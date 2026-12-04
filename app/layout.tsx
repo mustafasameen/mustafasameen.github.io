@@ -10,17 +10,17 @@ import { ThemeProvider } from "./theme-provider";
 const inter = Inter({ subsets: ["latin"] });
 
 const description =
-  "PhD student at the University of Florida building agentic AI systems and multi-agent simulations for transportation.";
+  "M.S. in AI Systems student at the University of Florida building agentic AI systems and multi-agent simulations for transportation.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Mustafa Sameen - PhD Student",
+    default: "Mustafa Sameen - M.S. in AI Systems",
     template: "%s | Mustafa Sameen",
   },
   description,
   openGraph: {
-    title: "Mustafa Sameen - PhD Student",
+    title: "Mustafa Sameen - M.S. in AI Systems",
     description,
     url: SITE_URL,
     siteName: "Mustafa Sameen",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Mustafa Sameen — PhD Student, University of Florida",
+        alt: "Mustafa Sameen — M.S. in AI Systems, University of Florida",
       },
     ],
   },
