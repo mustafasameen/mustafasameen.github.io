@@ -66,12 +66,6 @@ type Degree = {
 const education: Degree[] = [
   {
     school: "University of Florida",
-    schoolUrl: "https://www.ufl.edu",
-    degree: "Ph.D.",
-    note: "In progress",
-  },
-  {
-    school: "University of Florida",
     schoolUrl: "https://msais.eng.ufl.edu",
     degree: "M.S. in Artificial Intelligence Systems",
     note: "In progress",
