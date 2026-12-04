@@ -13,7 +13,7 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Mustafa Sameen",
-  jobTitle: "PhD Student",
+  jobTitle: "M.S. in AI Systems Student",
   worksFor: {
     "@type": "Organization",
     name: "University of Florida",
@@ -73,17 +73,9 @@ export default function About() {
     <Container size="large" className="container animate-enter">
       <div className="prose prose-zinc dark:prose-invert mt-5 text-zinc-800 dark:text-zinc-200">
         <p>
-          I am a second-year Ph.D. student at the{" "}
+          I am a graduate student at the{" "}
           <TextLink href="https://www.ufl.edu">University of Florida</TextLink>
-          , advised by{" "}
-          <TextLink href="https://essie.ufl.edu/people/name/xilei-zhao/">
-            Dr. Xilei Zhao
-          </TextLink>{" "}
-          in the{" "}
-          <TextLink href="https://faculty.eng.ufl.edu/sermos-lab/">
-            SERMoS Lab
-          </TextLink>
-          , and I am also pursuing an{" "}
+          , pursuing an{" "}
           <TextLink href="https://msais.eng.ufl.edu">
             M.S. in Artificial Intelligence Systems
           </TextLink>
