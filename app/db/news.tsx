@@ -58,16 +58,6 @@ export const newsItems: NewsItem[] = [
   },
   {
     year: "2025",
-    month: "Aug",
-    content: (
-      <>
-        Started my Ph.D. in Civil and Coastal Engineering at the{" "}
-        <TextLink href="https://www.ufl.edu">University of Florida</TextLink>.
-      </>
-    ),
-  },
-  {
-    year: "2025",
     month: "Jul",
     content: (
       <>
