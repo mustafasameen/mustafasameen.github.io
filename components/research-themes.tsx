@@ -6,8 +6,11 @@ type Theme = {
   title: string;
   description: string;
   ongoing: ReactNode;
-  papers: { slug: string; label: string; venue: string }[];
+  papers: { slug: string; label: string; venue: string; href?: string; image?: string }[];
 };
+
+const demoLink =
+  "underline underline-offset-2 transition-colors hover:text-emerald-800 dark:hover:text-emerald-300";
 
 const THEMES: Theme[] = [
   {
@@ -39,20 +42,43 @@ const THEMES: Theme[] = [
       "LLM agents that decide for one person or moderate a group, with guarantees on when they can act without asking.",
     ongoing: (
       <>
-        PROXY, a delegate that commits to a choice or defers with a short list;
-        LEMMA, a tool-using moderator for group decisions (
+        PROXY, a delegate that commits to a choice or defers with a short list (
         <a
-          href="https://mustafasameen.github.io/lemma-demo"
+          href="https://mustafasameen.github.io/proxy-demo/"
           target="_blank"
           rel="noopener noreferrer"
-          className="underline underline-offset-2 transition-colors hover:text-emerald-800 dark:hover:text-emerald-300"
+          className={demoLink}
+        >
+          demo
+        </a>
+        ); LEMMA, a tool-using moderator for group decisions (
+        <a
+          href="https://mustafasameen.github.io/lemma-demo/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={demoLink}
         >
           demo
         </a>
         ).
       </>
     ),
-    papers: [],
+    papers: [
+      {
+        slug: "proxy-demo",
+        label: "PROXY",
+        venue: "Interactive demo",
+        href: "https://mustafasameen.github.io/proxy-demo/",
+        image: "/images/projects/proxy.webp",
+      },
+      {
+        slug: "lemma-demo",
+        label: "LEMMA",
+        venue: "Interactive demo",
+        href: "https://mustafasameen.github.io/lemma-demo/",
+        image: "/images/projects/lemma.webp",
+      },
+    ],
   },
 ];
 
@@ -114,8 +140,8 @@ export default function ResearchThemes({
           key={paper.slug}
           label={paper.label}
           venue={paper.venue}
-          href={meta?.pdfUrl || "/publications"}
-          image={meta?.image}
+          href={paper.href || meta?.pdfUrl || "/publications"}
+          image={paper.image || meta?.image}
         />
       );
     });
