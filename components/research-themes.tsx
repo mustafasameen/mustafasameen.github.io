@@ -28,7 +28,7 @@ const THEMES: Theme[] = [
       "LLM models of people grounded in behavioral theory and personal records (SAPA, PEMAND), and a benchmark of what LLMs recover from those records (GAUGE).",
     ongoing: "evacuation agents built from GPS traces, one per real resident.",
     papers: [
-      { slug: "pemant", label: "PEMAND", venue: "arXiv preprint" },
+      { slug: "pemant", label: "PEMAND", venue: "TRB 2027" },
       { slug: "gauge", label: "GAUGE", venue: "UMFM @ SIGSPATIAL 2026" },
       { slug: "sapa", label: "SAPA", venue: "Preprint" },
     ],
