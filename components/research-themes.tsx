@@ -1,45 +1,58 @@
 import { getPublications } from "@/app/db/publications";
 import Image from "next/image";
+import type { ReactNode } from "react";
 
 type Theme = {
   title: string;
   description: string;
-  ongoing: string;
+  ongoing: ReactNode;
   papers: { slug: string; label: string; venue: string }[];
 };
 
-// Ongoing work is described, never named: the preprints are not out yet.
 const THEMES: Theme[] = [
   {
-    title: "Agents that act for people",
+    title: "Learning behavior from real-world data",
     description:
-      "LLM agents that negotiate, decide and delegate on behalf of people and households.",
+      "Tools that measure what people do from GPS records (GHOST, GeoAI-Act, EMBER), and studies of how people move before, during and after disasters.",
     ongoing:
-      "Agents that act on one person's behalf, and agents that moderate group decisions.",
-    papers: [{ slug: "pemant", label: "PEMAND", venue: "Under review" }],
-  },
-  {
-    title: "Modeling individuals",
-    description:
-      "Behavior models grounded in theory and personal records, and benchmarks that test what LLMs recover.",
-    ongoing:
-      "Agents built from a person's own GPS trace that predict how they respond to change.",
-    papers: [
-      { slug: "gauge", label: "GAUGE", venue: "UMFM @ SIGSPATIAL 2026" },
-      { slug: "sapa", label: "SAPA", venue: "Preprint" },
-    ],
-  },
-  {
-    title: "Mobility and disasters",
-    description:
-      "How people move before, during and after disasters, and tools that measure it from location data.",
-    ongoing:
-      "Everyday mobility, recorded before a hazard strikes, reveals who evacuates, who stays and when, across wildfires and hurricanes.",
+      "how everyday mobility before a hazard relates to who evacuates, who stays and when, across wildfires and hurricanes.",
     papers: [
       { slug: "look-both-ways", label: "Look Both Ways", venue: "HuMob @ SIGSPATIAL 2026" },
       { slug: "geoai-act", label: "GeoAI-Act", venue: "GeoAI @ SIGSPATIAL 2026" },
       { slug: "ghost-trb", label: "GHOST", venue: "TRB 2026" },
     ],
+  },
+  {
+    title: "Simulating people with LLM agents",
+    description:
+      "LLM models of people grounded in behavioral theory and personal records (SAPA, PEMAND), and a benchmark of what LLMs recover from those records (GAUGE).",
+    ongoing: "evacuation agents built from GPS traces, one per real resident.",
+    papers: [
+      { slug: "pemant", label: "PEMAND", venue: "arXiv preprint" },
+      { slug: "gauge", label: "GAUGE", venue: "UMFM @ SIGSPATIAL 2026" },
+      { slug: "sapa", label: "SAPA", venue: "Preprint" },
+    ],
+  },
+  {
+    title: "Agents that act for people",
+    description:
+      "LLM agents that decide for one person or moderate a group, with guarantees on when they can act without asking.",
+    ongoing: (
+      <>
+        PROXY, a delegate that commits to a choice or defers with a short list;
+        LEMMA, a tool-using moderator for group decisions (
+        <a
+          href="https://mustafasameen.github.io/lemma-demo"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline underline-offset-2 transition-colors hover:text-emerald-800 dark:hover:text-emerald-300"
+        >
+          demo
+        </a>
+        ).
+      </>
+    ),
+    papers: [],
   },
 ];
 

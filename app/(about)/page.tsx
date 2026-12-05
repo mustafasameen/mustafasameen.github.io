@@ -31,10 +31,11 @@ const structuredData = {
 };
 
 const KEYWORDS = [
+  "Behavioral modeling",
   "LLM agents",
   "Multi-agent simulation",
-  "Behavioral modeling",
   "LLM evaluation",
+  "Human mobility",
   "GeoAI",
   "Disaster resilience",
 ];
@@ -89,13 +90,12 @@ export default function About() {
           I build{" "}
           <span className="font-medium">
             AI systems that model human behavior
-          </span>{" "}
-          &mdash; LLM agents and multi-agent simulations grounded in behavioral
-          theory, and the benchmarks that test whether they get it right. Much
-          of my work is in{" "}
-          <span className="font-medium">human mobility</span>, from everyday
-          travel decisions to how people move before, during, and after
-          disasters.
+          </span>
+          , and I test them against what people actually do. My work has three
+          parts: learning behavior from real-world data, simulating people with
+          LLM agents, and building agents that can be trusted to act for them.
+          Much of it is in human mobility, from everyday travel decisions to how
+          people move before, during, and after disasters.
         </p>
       </div>
       <ul
