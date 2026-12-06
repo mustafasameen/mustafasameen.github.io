@@ -10,7 +10,7 @@ import { ThemeProvider } from "./theme-provider";
 const inter = Inter({ subsets: ["latin"] });
 
 const description =
-  "M.S. in AI Systems student at the University of Florida building agentic AI systems and multi-agent simulations for transportation.";
+  "M.S. in AI Systems student at the University of Florida. Research on AI models of human behavior, with a focus on simulating people with large language models (LLMs).";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

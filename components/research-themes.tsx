@@ -14,11 +14,22 @@ const demoLink =
 
 const THEMES: Theme[] = [
   {
+    title: "Simulating people with LLMs",
+    description:
+      "LLM models of travelers' attitudes guided by behavioral theory (SAPA), and a benchmark that tests what LLMs know about one person's movement (GAUGE).",
+    ongoing:
+      "an LLM agent for each resident in Hurricane Ian GPS data, built from that resident's own record and tested against the resident's recorded movement.",
+    papers: [
+      { slug: "gauge", label: "GAUGE", venue: "UMFM @ SIGSPATIAL 2026" },
+      { slug: "sapa", label: "SAPA", venue: "Preprint" },
+    ],
+  },
+  {
     title: "Learning behavior from real-world data",
     description:
       "Tools that measure what people do from GPS records (GHOST, GeoAI-Act, EMBER), and studies of how people move before, during and after disasters.",
     ongoing:
-      "how everyday mobility before a hazard relates to who evacuates, who stays and when, across wildfires and hurricanes.",
+      "how everyday movement before a hazard relates to what people do in it, across wildfires and hurricanes.",
     papers: [
       { slug: "look-both-ways", label: "Look Both Ways", venue: "HuMob @ SIGSPATIAL 2026" },
       { slug: "geoai-act", label: "GeoAI-Act", venue: "GeoAI @ SIGSPATIAL 2026" },
@@ -26,20 +37,9 @@ const THEMES: Theme[] = [
     ],
   },
   {
-    title: "Simulating people with LLM agents",
-    description:
-      "LLM models of people grounded in behavioral theory and personal records (SAPA, PEMAND), and a benchmark of what LLMs recover from those records (GAUGE).",
-    ongoing: "evacuation agents built from GPS traces, one per real resident.",
-    papers: [
-      { slug: "pemant", label: "PEMAND", venue: "TRB 2027" },
-      { slug: "gauge", label: "GAUGE", venue: "UMFM @ SIGSPATIAL 2026" },
-      { slug: "sapa", label: "SAPA", venue: "Preprint" },
-    ],
-  },
-  {
     title: "Agents that act for people",
     description:
-      "LLM agents that decide for one person or moderate a group, with guarantees on when they can act without asking.",
+      "LLM agents that negotiate for the members of a household (PEMAND), moderate a group (LEMMA), or decide for one person with a guarantee on how often they are wrong (PROXY).",
     ongoing: (
       <>
         PROXY, a delegate that commits to a choice or defers with a short list (
@@ -51,7 +51,7 @@ const THEMES: Theme[] = [
         >
           demo
         </a>
-        ); LEMMA, a tool-using moderator for group decisions (
+        ), and LEMMA, a tool-using moderator for group decisions (
         <a
           href="https://mustafasameen.github.io/lemma-demo/"
           target="_blank"
@@ -64,6 +64,7 @@ const THEMES: Theme[] = [
       </>
     ),
     papers: [
+      { slug: "pemant", label: "PEMAND", venue: "TRB 2027" },
       {
         slug: "proxy-demo",
         label: "PROXY",

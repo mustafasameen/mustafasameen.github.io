@@ -11,6 +11,20 @@ export type NewsItem = {
 export const newsItems: NewsItem[] = [
   {
     year: "2026",
+    month: "Nov",
+    content: (
+      <>
+        Presented three papers in person at ACM SIGSPATIAL 2026 in Riverside,
+        CA. Look Both Ways placed 4th of 80 teams in the{" "}
+        <TextLink href="https://takayabe0505.github.io/humob-2026/">
+          HuMob Challenge
+        </TextLink>
+        .
+      </>
+    ),
+  },
+  {
+    year: "2026",
     month: "Sep",
     content: (
       <>

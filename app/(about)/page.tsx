@@ -31,7 +31,7 @@ const structuredData = {
 };
 
 const KEYWORDS = [
-  "Behavioral modeling",
+  "LLM simulation of human behavior",
   "LLM agents",
   "Multi-agent simulation",
   "LLM evaluation",
@@ -80,6 +80,10 @@ export default function About() {
           <TextLink href="https://msais.eng.ufl.edu">
             M.S. in Artificial Intelligence Systems
           </TextLink>
+          , where I work with Professor Xilei Zhao in the{" "}
+          <TextLink href="https://faculty.eng.ufl.edu/sermos-lab/">
+            SERMoS Lab
+          </TextLink>
           . Before that, I graduated from{" "}
           <TextLink href="https://www.coloradocollege.edu">
             Colorado College
@@ -87,15 +91,14 @@ export default function About() {
           with a double major in Computer Science and Mathematics.
         </p>
         <p>
-          I build{" "}
-          <span className="font-medium">
-            AI systems that model human behavior
-          </span>
-          , and I test them against what people actually do. My work has three
-          parts: learning behavior from real-world data, simulating people with
-          LLM agents, and building agents that can be trusted to act for them.
-          Much of it is in human mobility, from everyday travel decisions to how
-          people move before, during, and after disasters.
+          My research is on{" "}
+          <span className="font-medium">AI models of human behavior</span>,
+          with a focus on simulating people with large language models (LLMs).
+          My goal is to make these simulations trustworthy. A simulated person
+          should be checked against the real one, grounded in records of what
+          that person does, and reliable enough to act on. Much of my work is
+          in human mobility, from everyday travel decisions to how people move
+          before, during, and after disasters.
         </p>
       </div>
       <ul
