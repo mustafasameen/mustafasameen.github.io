@@ -88,7 +88,8 @@ export default function About() {
           <TextLink href="https://www.coloradocollege.edu">
             Colorado College
           </TextLink>{" "}
-          with a double major in Computer Science and Mathematics.
+          with a double major in Computer Science and Mathematics. I am applying
+          to PhD programs for Fall 2027.
         </p>
         <p>
           My research is on{" "}

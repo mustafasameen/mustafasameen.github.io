@@ -45,15 +45,6 @@ const roles: Role[] = [
       "Designed a Spatial-RAG pipeline over transit data (GTFS and GIS) for the Chicago Transit Authority, and prototyped LLM agents that reason about delay propagation and rerouting in transit networks.",
     tags: ["Spatial RAG", "Transit operations"],
   },
-  {
-    org: "Colorado College — Math & Computer Science",
-    orgUrl: "https://www.coloradocollege.edu",
-    title: "Undergraduate Researcher (Senior Thesis)",
-    period: "Aug 2024 — May 2025",
-    summary:
-      "Built FORMAL, an agentic retrieval-augmented system that translates natural-language mathematics into Lean 4. With local LLMs it reached 92% syntactic correctness and 83% semantic accuracy on the Lean-Workbook benchmark.",
-    tags: ["Lean 4", "Formal methods"],
-  },
 ];
 
 type Degree = {
