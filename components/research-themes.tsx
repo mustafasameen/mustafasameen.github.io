@@ -18,7 +18,7 @@ const THEMES: Theme[] = [
     description:
       "LLM models of travelers' attitudes guided by behavioral theory (SAPA), and a benchmark that tests what LLMs know about one person's movement (GAUGE).",
     ongoing:
-      "an LLM agent for each resident in Hurricane Ian GPS data, built from that resident's own record and tested against the resident's recorded movement.",
+      "an LLM agent for each resident in Hurricane Ian GPS data, fine-tuned on that resident's own record and tested against the resident's recorded movement.",
     papers: [
       { slug: "gauge", label: "GAUGE", venue: "UMFM @ SIGSPATIAL 2026" },
       { slug: "sapa", label: "SAPA", venue: "Preprint" },
@@ -37,7 +37,7 @@ const THEMES: Theme[] = [
     ],
   },
   {
-    title: "Agents that act for people",
+    title: "Agents that decide and negotiate for people and groups",
     description:
       "LLM agents that negotiate for the members of a household (PEMAND), moderate a group (LEMMA), or decide for one person with a guarantee on how often they are wrong (PROXY).",
     ongoing: (

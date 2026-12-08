@@ -26,7 +26,7 @@ const roles: Role[] = [
     title: "Graduate Research Assistant",
     period: "Jul 2025 — Present",
     summary:
-      "Advised by Professor Xilei Zhao. I test simulated people against real ones, ground them in records of behavior, and build agents that act for people, in the three directions below.",
+      "Advised by Professor Xilei Zhao. I test simulated people against real ones, ground them in records of behavior, and build agents that decide and negotiate for people and groups, in the three directions below.",
     tags: [
       "LLM agents",
       "Reinforcement learning",
