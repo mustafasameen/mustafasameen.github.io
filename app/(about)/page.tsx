@@ -31,10 +31,11 @@ const structuredData = {
 };
 
 const KEYWORDS = [
-  "LLM simulation of human behavior",
+  "AI models of human behavior",
   "LLM agents",
-  "Multi-agent simulation",
+  "Multi-agent systems",
   "LLM evaluation",
+  "Computational social science",
   "Human mobility",
   "GeoAI",
   "Disaster resilience",
@@ -93,13 +94,22 @@ export default function About() {
         </p>
         <p>
           My research is on{" "}
-          <span className="font-medium">AI models of human behavior</span>,
-          with a focus on simulating people with large language models (LLMs).
-          My goal is to make these simulations trustworthy. A simulated person
-          should be checked against the real one, grounded in records of what
-          that person does, and reliable enough to act on. Much of my work is
-          in human mobility, from everyday travel decisions to how people move
-          before, during, and after disasters.
+          <span className="font-medium">
+            AI models of human behavior and LLM agents that act for people
+          </span>
+          , with a focus on evaluation and reliability. A model can reproduce a
+          population&apos;s behavior while being wrong about every person in
+          it, and scores that compare population distributions cannot tell the
+          difference. I want to know when a model of a person is right about
+          that person, and what an agent needs beyond accuracy before people
+          can rely on it.
+        </p>
+        <p>
+          My interests lie in LLM agents and multi-agent systems, the
+          evaluation of large language models, and computational social
+          science. I have studied them so far in human mobility and disasters,
+          where transportation agencies, emergency managers, and researchers
+          plan around what people will do.
         </p>
       </div>
       <ul

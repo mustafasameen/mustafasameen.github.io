@@ -26,13 +26,13 @@ const roles: Role[] = [
     title: "Graduate Research Assistant",
     period: "Jul 2025 — Present",
     summary:
-      "Advised by Professor Xilei Zhao. I test simulated people against real ones, ground them in records of behavior, and build agents that decide and negotiate for people and groups, in the three directions below.",
+      "Advised by Professor Xilei Zhao. I test AI models against the people they stand for, ground LLM agents in behavioral data, and build agents that negotiate and decide for people, in the three directions below.",
     tags: [
       "LLM agents",
+      "LLM evaluation",
       "Reinforcement learning",
-      "Multi-agent simulation",
-      "Mobility data",
-      "Disaster resilience",
+      "Multi-agent systems",
+      "Human mobility and disasters",
     ],
     body: <ResearchThemes layout="rows" />,
   },

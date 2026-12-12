@@ -14,7 +14,7 @@ const demoLink =
 
 const THEMES: Theme[] = [
   {
-    title: "Simulating people with LLMs",
+    title: "Evaluating models of individual people",
     description:
       "LLM models of travelers' attitudes guided by behavioral theory (SAPA), and a benchmark that tests what LLMs know about one person's movement (GAUGE).",
     ongoing:
@@ -25,7 +25,7 @@ const THEMES: Theme[] = [
     ],
   },
   {
-    title: "Learning behavior from real-world data",
+    title: "Inferring behavior from location data",
     description:
       "Tools that measure what people do from GPS records (GHOST, GeoAI-Act, EMBER), and studies of how people move before, during and after disasters.",
     ongoing:
@@ -37,23 +37,14 @@ const THEMES: Theme[] = [
     ],
   },
   {
-    title: "Agents that decide and negotiate for people and groups",
+    title: "Agents that negotiate and decide for people",
     description:
-      "LLM agents that negotiate for the members of a household (PEMAND), moderate a group (LEMMA), or decide for one person with a guarantee on how often they are wrong (PROXY).",
+      "LLM agents that negotiate for the members of a household (PEMAND) or decide for one person with a guarantee on how often they are wrong (PROXY). BEACON, a geospatial agent, writes and runs its own disaster-risk analysis and asks a person about the choices that depend on values.",
     ongoing: (
       <>
         PROXY, a delegate that commits to a choice or defers with a short list (
         <a
           href="https://mustafasameen.github.io/proxy-demo/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className={demoLink}
-        >
-          demo
-        </a>
-        ), and LEMMA, a tool-using moderator for group decisions (
-        <a
-          href="https://mustafasameen.github.io/lemma-demo/"
           target="_blank"
           rel="noopener noreferrer"
           className={demoLink}
@@ -73,11 +64,11 @@ const THEMES: Theme[] = [
         image: "/images/projects/proxy.webp",
       },
       {
-        slug: "lemma-demo",
-        label: "LEMMA",
-        venue: "Interactive demo",
-        href: "https://mustafasameen.github.io/lemma-demo/",
-        image: "/images/projects/lemma.webp",
+        slug: "beacon",
+        label: "BEACON",
+        venue: "Code",
+        href: "https://github.com/mustafasameen/beacon",
+        image: "/images/projects/beacon.webp",
       },
     ],
   },
@@ -112,7 +103,10 @@ function PaperChip({
             className="aspect-[2/1] h-auto w-full object-contain dark:brightness-[0.9]"
           />
         </span>
-      ) : null}
+      ) : (
+        // Keeps a chip without a picture aligned with the chips that have one.
+        <span aria-hidden="true" className="block w-14 shrink-0" />
+      )}
       <span className="min-w-0 leading-tight">
         <span className="block text-sm font-medium text-zinc-900 transition-colors group-hover:text-emerald-800 dark:text-zinc-100 dark:group-hover:text-emerald-300">
           {label}
