@@ -30,17 +30,6 @@ const structuredData = {
   ],
 };
 
-const KEYWORDS = [
-  "AI models of human behavior",
-  "LLM agents",
-  "Multi-agent systems",
-  "LLM evaluation",
-  "Computational social science",
-  "Human mobility",
-  "GeoAI",
-  "Disaster resilience",
-];
-
 function SectionHeading({
   label,
   href,
@@ -68,7 +57,11 @@ function SectionHeading({
 export default function About() {
   const featured = getPublications()
     .filter((pub) => pub.metadata.featured === "true")
-    .sort((a, b) => Number(b.metadata.year || 0) - Number(a.metadata.year || 0));
+    .sort(
+      (a, b) =>
+        Number(a.metadata.featuredOrder || 99) -
+        Number(b.metadata.featuredOrder || 99)
+    );
   const recentNews = newsItems.slice(0, 3);
 
   return (
@@ -112,14 +105,6 @@ export default function About() {
           plan around what people will do.
         </p>
       </div>
-      <ul
-        aria-label="Research interests"
-        className="dot-list mt-4 max-w-[15rem] gap-y-1 sm:max-w-[22.5rem] text-xs text-zinc-500 dark:text-zinc-400"
-      >
-        {KEYWORDS.map((keyword) => (
-          <li key={keyword}>{keyword}</li>
-        ))}
-      </ul>
       <div className="mt-8">
         <Social />
       </div>

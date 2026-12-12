@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 type Theme = {
   title: string;
   description: string;
+  homeDescription?: string; // shorter text for the home page
   ongoing: ReactNode;
   papers: { slug: string; label: string; venue: string; href?: string; image?: string }[];
 };
@@ -39,10 +40,12 @@ const THEMES: Theme[] = [
   {
     title: "Agents that negotiate and decide for people",
     description:
-      "LLM agents that negotiate for the members of a household (PEMAND) or decide for one person with a guarantee on how often they are wrong (PROXY). BEACON, a geospatial agent, writes and runs its own disaster-risk analysis and asks a person about the choices that depend on values.",
+      "LLM agents that negotiate for the members of a household (PEMAND) or decide for one person with a guarantee on how often its committed choices are wrong (PROXY). BEACON, a geospatial agent, writes and runs its own disaster-risk analysis and asks a person about the choices that depend on values.",
+    homeDescription:
+      "LLM agents that negotiate for the members of a household (PEMAND), decide for one person with a statistical guarantee (PROXY) and analyze disaster risk (BEACON).",
     ongoing: (
       <>
-        PROXY, a delegate that commits to a choice or defers with a short list (
+        PROXY, a delegate that commits to a choice or defers with a shortlist (
         <a
           href="https://mustafasameen.github.io/proxy-demo/"
           target="_blank"
@@ -149,7 +152,7 @@ export default function ResearchThemes({
       <p
         className={`mt-1.5 leading-relaxed text-zinc-700 dark:text-zinc-300 ${columns ? "text-[0.95rem] md:text-sm" : "text-[0.95rem]"}`}
       >
-        {theme.description}
+        {columns ? theme.homeDescription || theme.description : theme.description}
       </p>
     </div>
   );
@@ -164,17 +167,15 @@ export default function ResearchThemes({
   );
 
   if (columns) {
-    // Home: papers are left out because Selected publications follows directly.
-    // Subgrid keeps the descriptions and in-progress lines on shared rows.
+    // Home: short descriptions only. Papers and in-progress lines live on Experience.
     return (
       <div className="grid gap-x-6 gap-y-10 md:grid-cols-3 md:gap-y-0">
         {THEMES.map((theme) => (
           <article
             key={theme.title}
-            className="border-t-2 border-emerald-600/70 pt-4 dark:border-emerald-400/60 md:row-span-2 md:grid md:grid-rows-subgrid"
+            className="border-t-2 border-emerald-600/70 pt-4 dark:border-emerald-400/60"
           >
             {heading(theme)}
-            {ongoing(theme)}
           </article>
         ))}
       </div>

@@ -40,7 +40,7 @@ export const newsItems: NewsItem[] = [
         <TextLink href="https://events.ornl.gov/acmsigspatial-geoai2026/">
           GeoAI
         </TextLink>
-        . See you in Riverside, CA, in November!
+        .
       </>
     ),
   },

@@ -26,7 +26,7 @@ const roles: Role[] = [
     title: "Graduate Research Assistant",
     period: "Jul 2025 — Present",
     summary:
-      "Advised by Professor Xilei Zhao. I test AI models against the people they stand for, ground LLM agents in behavioral data, and build agents that negotiate and decide for people, in the three directions below.",
+      "Advised by Professor Xilei Zhao. My work follows three directions: evaluating models of individual people, inferring behavior from location data, and building agents that negotiate and decide for people.",
     tags: [
       "LLM agents",
       "LLM evaluation",

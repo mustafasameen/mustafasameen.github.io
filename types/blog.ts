@@ -14,6 +14,7 @@ export interface Publication {
     image?: string; // teaser figure shown in "Selected publications"
     summary?: string; // one-line description shown next to the figure
     featured?: string;
+    featuredOrder?: string; // rank in Selected publications on the home page
   };
   content: string;
 }
