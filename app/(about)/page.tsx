@@ -86,23 +86,26 @@ export default function About() {
           to PhD programs for Fall 2027.
         </p>
         <p>
-          My research is on{" "}
+          My research is in{" "}
           <span className="font-medium">
-            AI models of human behavior and LLM agents that act for people
+            natural language processing, multi-agent systems, and
+            computational social science
           </span>
-          , with a focus on evaluation and reliability. A model can reproduce a
+          . My goal is to build AI that is accurate about each person it models
+          and that people can trust to act for them. Large language models
+          (LLMs) are starting to stand in for individuals, households, and
+          communities in surveys and experiments. Personal agents have begun to
+          make choices for the people they serve. Yet a model can reproduce a
           population&apos;s behavior while being wrong about every person in
-          it, and scores that compare population distributions cannot tell the
-          difference. I want to know when a model of a person is right about
-          that person, and what an agent needs beyond accuracy before people
-          can rely on it.
+          it.
         </p>
         <p>
-          My interests lie in LLM agents and multi-agent systems, the
-          evaluation of large language models, and computational social
-          science. I have studied them so far in human mobility and disasters,
-          where transportation agencies, emergency managers, and researchers
-          plan around what people will do.
+          My plan for the PhD follows this goal in three areas. They are the
+          evaluation of AI models of people, LLM agents for computational social
+          science, and trustworthy multi-agent systems. My work so far has been
+          in human mobility and disasters, where transportation agencies,
+          emergency managers, and researchers plan around how people will
+          behave.
         </p>
       </div>
       <div className="mt-8">

@@ -26,7 +26,7 @@ const roles: Role[] = [
     title: "Graduate Research Assistant",
     period: "Jul 2025 — Present",
     summary:
-      "Advised by Professor Xilei Zhao. My work follows three directions: evaluating models of individual people, inferring behavior from location data, and building agents that negotiate and decide for people.",
+      "Advised by Professor Xilei Zhao. My work follows three directions: evaluating models of individual mobility, inferring behavior from location data, and building agents that negotiate and decide for people.",
     tags: [
       "LLM agents",
       "LLM evaluation",

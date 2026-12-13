@@ -15,7 +15,7 @@ const demoLink =
 
 const THEMES: Theme[] = [
   {
-    title: "Evaluating models of individual people",
+    title: "Evaluating models of individual mobility",
     description:
       "LLM models of travelers' attitudes guided by behavioral theory (SAPA), and a benchmark that tests what LLMs know about one person's movement (GAUGE).",
     ongoing:
