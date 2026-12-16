@@ -82,30 +82,17 @@ export default function About() {
           <TextLink href="https://www.coloradocollege.edu">
             Colorado College
           </TextLink>{" "}
-          with a double major in Computer Science and Mathematics. I am applying
-          to PhD programs for Fall 2027.
+          with a double major in Computer Science and Mathematics.
         </p>
         <p>
-          My research is in{" "}
+          I work on{" "}
           <span className="font-medium">
             natural language processing, multi-agent systems, and
             computational social science
           </span>
-          . My goal is to build AI that is accurate about each person it models
-          and that people can trust to act for them. Large language models
-          (LLMs) are starting to stand in for individuals, households, and
-          communities in surveys and experiments. Personal agents have begun to
-          make choices for the people they serve. Yet a model can reproduce a
-          population&apos;s behavior while being wrong about every person in
-          it.
-        </p>
-        <p>
-          My plan for the PhD follows this goal in three areas. They are the
-          evaluation of AI models of people, LLM agents for computational social
-          science, and trustworthy multi-agent systems. My work so far has been
-          in human mobility and disasters, where transportation agencies,
-          emergency managers, and researchers plan around how people will
-          behave.
+          . I test whether AI models of people are right about each person,
+          and I build LLM agents that act for people. Most of my work uses
+          human mobility and disaster data.
         </p>
       </div>
       <div className="mt-8">
