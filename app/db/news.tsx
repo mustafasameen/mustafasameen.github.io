@@ -14,8 +14,9 @@ export const newsItems: NewsItem[] = [
     month: "Nov",
     content: (
       <>
-        Presented three papers in person at ACM SIGSPATIAL 2026 in Riverside,
-        CA. Look Both Ways placed 4th of 80 teams in the{" "}
+        Three of our papers were at ACM SIGSPATIAL 2026 in Riverside, CA, and I
+        presented GAUGE and Look Both Ways. Look Both Ways placed 4th of 80
+        teams in the{" "}
         <TextLink href="https://takayabe0505.github.io/humob-2026/">
           HuMob Challenge
         </TextLink>
